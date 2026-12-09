@@ -4,7 +4,7 @@ import type {
   RegistrationFlow,
   UiNode,
   UiNodeInputAttributes,
-} from "../../../../../../../common/apis/falcon/types";
+} from "../../../../../common/apis/falcon/types";
 
 export type InputNode = OverrideProperties<
   UiNode,
@@ -13,7 +13,7 @@ export type InputNode = OverrideProperties<
   }
 >;
 
-export type RegistrationFormInput = {
+export type CompleteRegistrationWidgetInput = {
   domain?: null | string;
   flow: RegistrationFlow;
 };

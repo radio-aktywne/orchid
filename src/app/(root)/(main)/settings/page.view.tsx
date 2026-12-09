@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import type { PageViewInput } from "../../../types";
 import type { Schemas } from "./schemas";
 
+import { Page } from "../../../../common/core/components/generic/page";
 import { createErrorUrl } from "../../../../common/core/lib/flow/create-error-url";
 import { SettingsWidget } from "../../../../isomorphic/core/components/flow/settings-widget";
 import { localizedRedirect } from "../../../../server/routing/lib/localized-redirect";
@@ -31,5 +32,9 @@ export async function SettingsPageView({
     return { flow: data };
   })();
 
-  return <SettingsWidget flow={flow} />;
+  return (
+    <Page>
+      <SettingsWidget flow={flow} />
+    </Page>
+  );
 }

@@ -1,6 +1,7 @@
 import type { PageViewInput } from "../../../types";
 import type { Schemas } from "./schemas";
 
+import { Page } from "../../../../common/core/components/generic/page";
 import { ErrorWidget } from "../../../../isomorphic/core/components/flow/error-widget";
 import { state } from "../../../../server/state/vars/state";
 
@@ -25,5 +26,9 @@ export async function ErrorPageView({
     return { error: data };
   })();
 
-  return <ErrorWidget error={error} />;
+  return (
+    <Page>
+      <ErrorWidget error={error} />
+    </Page>
+  );
 }

@@ -17,7 +17,7 @@ async function getTitle({}: PageMetadataUtilityInput<
   typeof Schemas.Path,
   typeof Schemas.Query
 >) {
-  return msg({ message: "Logout • orchid" });
+  return msg({ message: "Logout • Account" });
 }
 
 export async function generateMetadata({}: PageMetadataInput<

@@ -17,7 +17,7 @@ async function getTitle({}: PageMetadataUtilityInput<
   typeof Schemas.Path,
   typeof Schemas.Query
 >) {
-  return msg({ message: "Error • orchid" });
+  return msg({ message: "Error • Account" });
 }
 
 export async function generateMetadata({

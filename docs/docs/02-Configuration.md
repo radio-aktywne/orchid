@@ -34,6 +34,10 @@ You can configure the app at runtime using various environment variables:
 - `ORCHID__DEBUG` -
   enable debug mode
   (default: `true`)
+- `ORCHID__LOCALIZATION__LOCALES__DEFAULT` -
+  locale to use when neither the user's preferred locale
+  nor the locales accepted by the client are supported
+  (default: `pl`)
 - `ORCHID__OIDC__GOOGLE__DOMAIN` -
   domain of the Google organization to enforce when logging in
   (default: ``)

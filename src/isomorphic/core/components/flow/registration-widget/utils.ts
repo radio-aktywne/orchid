@@ -1,4 +1,4 @@
-import type { RegistrationFlow } from "../../../../../../../common/apis/falcon/types";
+import type { RegistrationFlow } from "../../../../../common/apis/falcon/types";
 import type { InputNode } from "./types";
 
 export function getInputNode(flow: RegistrationFlow, name: string) {
