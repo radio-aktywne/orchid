@@ -10,7 +10,7 @@ function getDescription({}: ErrorMetadataUtilityInput = {}) {
 }
 
 function getTitle({}: ErrorMetadataUtilityInput = {}) {
-  return "Error • orchid";
+  return "Error • Account";
 }
 
 export default function GlobalError({ reset }: ErrorInput) {

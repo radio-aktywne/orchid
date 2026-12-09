@@ -517,7 +517,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await UpdateLoginFlowRequestSchema.parseAsync(data),
+        await UpdateLoginFlowRequestSchema.omit({ headers: true }).parseAsync(
+          data,
+        ),
       responseValidator: async (data) =>
         await UpdateLoginFlowResponseSchema.parseAsync(data),
       url: "/self-service/login",
@@ -566,7 +568,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await CreateNativeLoginFlowRequestSchema.parseAsync(data),
+        await CreateNativeLoginFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await CreateNativeLoginFlowResponseSchema.parseAsync(data),
       url: "/self-service/login/api",
@@ -614,7 +618,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await CreateBrowserLoginFlowRequestSchema.parseAsync(data),
+        await CreateBrowserLoginFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await CreateBrowserLoginFlowResponseSchema.parseAsync(data),
       url: "/self-service/login/browser",
@@ -658,7 +664,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await GetLoginFlowRequestSchema.parseAsync(data),
+        await GetLoginFlowRequestSchema.omit({ headers: true }).parseAsync(
+          data,
+        ),
       responseValidator: async (data) =>
         await GetLoginFlowResponseSchema.parseAsync(data),
       url: "/self-service/login/flows",
@@ -696,7 +704,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await UpdateLogoutFlowRequestSchema.parseAsync(data),
+        await UpdateLogoutFlowRequestSchema.omit({ headers: true }).parseAsync(
+          data,
+        ),
       responseValidator: async (data) =>
         await UpdateLogoutFlowResponseSchema.parseAsync(data),
       url: "/self-service/logout",
@@ -768,7 +778,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await CreateBrowserLogoutFlowRequestSchema.parseAsync(data),
+        await CreateBrowserLogoutFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await CreateBrowserLogoutFlowResponseSchema.parseAsync(data),
       url: "/self-service/logout/browser",
@@ -809,7 +821,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await UpdateRecoveryFlowRequestSchema.parseAsync(data),
+        await UpdateRecoveryFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await UpdateRecoveryFlowResponseSchema.parseAsync(data),
       url: "/self-service/recovery",
@@ -929,7 +943,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await GetRecoveryFlowRequestSchema.parseAsync(data),
+        await GetRecoveryFlowRequestSchema.omit({ headers: true }).parseAsync(
+          data,
+        ),
       responseValidator: async (data) =>
         await GetRecoveryFlowResponseSchema.parseAsync(data),
       url: "/self-service/recovery/flows",
@@ -982,7 +998,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await UpdateRegistrationFlowRequestSchema.parseAsync(data),
+        await UpdateRegistrationFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await UpdateRegistrationFlowResponseSchema.parseAsync(data),
       url: "/self-service/registration",
@@ -1122,7 +1140,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await GetRegistrationFlowRequestSchema.parseAsync(data),
+        await GetRegistrationFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await GetRegistrationFlowResponseSchema.parseAsync(data),
       url: "/self-service/registration/flows",
@@ -1190,7 +1210,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await UpdateSettingsFlowRequestSchema.parseAsync(data),
+        await UpdateSettingsFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await UpdateSettingsFlowResponseSchema.parseAsync(data),
       url: "/self-service/settings",
@@ -1241,7 +1263,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await CreateNativeSettingsFlowRequestSchema.parseAsync(data),
+        await CreateNativeSettingsFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await CreateNativeSettingsFlowResponseSchema.parseAsync(data),
       url: "/self-service/settings/api",
@@ -1292,7 +1316,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await CreateBrowserSettingsFlowRequestSchema.parseAsync(data),
+        await CreateBrowserSettingsFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await CreateBrowserSettingsFlowResponseSchema.parseAsync(data),
       url: "/self-service/settings/browser",
@@ -1336,7 +1362,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await GetSettingsFlowRequestSchema.parseAsync(data),
+        await GetSettingsFlowRequestSchema.omit({ headers: true }).parseAsync(
+          data,
+        ),
       responseValidator: async (data) =>
         await GetSettingsFlowResponseSchema.parseAsync(data),
       url: "/self-service/settings/flows",
@@ -1377,7 +1405,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await UpdateVerificationFlowRequestSchema.parseAsync(data),
+        await UpdateVerificationFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await UpdateVerificationFlowResponseSchema.parseAsync(data),
       url: "/self-service/verification",
@@ -1493,7 +1523,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await GetVerificationFlowRequestSchema.parseAsync(data),
+        await GetVerificationFlowRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await GetVerificationFlowResponseSchema.parseAsync(data),
       url: "/self-service/verification/flows",
@@ -1520,7 +1552,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await DisableMyOtherSessionsRequestSchema.parseAsync(data),
+        await DisableMyOtherSessionsRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await DisableMyOtherSessionsResponseSchema.parseAsync(data),
       url: "/sessions",
@@ -1547,7 +1581,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await ListMySessionsRequestSchema.parseAsync(data),
+        await ListMySessionsRequestSchema.omit({ headers: true }).parseAsync(
+          data,
+        ),
       responseValidator: async (data) =>
         await ListMySessionsResponseSchema.parseAsync(data),
       url: "/sessions",
@@ -1651,7 +1687,7 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await ToSessionRequestSchema.parseAsync(data),
+        await ToSessionRequestSchema.omit({ headers: true }).parseAsync(data),
       responseValidator: async (data) =>
         await ToSessionResponseSchema.parseAsync(data),
       url: "/sessions/whoami",
@@ -1678,7 +1714,9 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       requestValidator: async (data) =>
-        await DisableMySessionRequestSchema.parseAsync(data),
+        await DisableMySessionRequestSchema.omit({ headers: true }).parseAsync(
+          data,
+        ),
       responseValidator: async (data) =>
         await DisableMySessionResponseSchema.parseAsync(data),
       url: "/sessions/{id}",

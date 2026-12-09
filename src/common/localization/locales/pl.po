@@ -77,112 +77,161 @@ msgstr "/ustawienia/powrot"
 msgid "/settings/init"
 msgstr "/ustawienia/rozpocznij"
 
-#: src/client/example/components/example-widget/main.tsx:50
+#: src/app/(root)/layout.tsx:45
+#: src/isomorphic/core/components/flow/complete-registration-widget/main.tsx:37
+#: src/isomorphic/core/components/flow/error-widget/main.tsx:19
+#: src/isomorphic/core/components/flow/logout-success-widget/main.tsx:16
+#: src/isomorphic/core/components/flow/settings-widget/main.tsx:40
+msgid "Account"
+msgstr "Konto"
+
+#: src/isomorphic/identity/components/identity-widget/main.tsx:38
+msgid "All apps"
+msgstr "Wszystkie aplikacje"
+
+#: src/client/example/components/example-widget/main.tsx:51
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:24
 msgid "An unexpected error occurred"
 msgstr "Wystąpił nieoczekiwany błąd"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:39
-msgid "Apps"
-msgstr "Aplikacje"
-
-#: src/isomorphic/core/components/flow/registration-widget/components/complete-registration-form/main.tsx:65
+#: src/isomorphic/core/components/flow/complete-registration-widget/main.tsx:49
 msgid "Continue"
 msgstr "Kontynuuj"
 
-#: src/isomorphic/core/components/flow/registration-widget/components/complete-registration-form/main.tsx:36
-#: src/isomorphic/core/components/flow/settings-widget/main.tsx:33
-msgid "Display Name"
+#: src/isomorphic/core/components/flow/complete-registration-widget/main.tsx:73
+#: src/isomorphic/core/components/flow/settings-widget/main.tsx:82
+msgid "Display name"
 msgstr "Nazwa"
+
+#: src/isomorphic/core/components/flow/complete-registration-widget/main.tsx:76
+#: src/isomorphic/core/components/flow/settings-widget/main.tsx:85
+msgid "Enter display name"
+msgstr "Wprowadź nazwę"
+
+#: src/isomorphic/core/components/flow/complete-registration-widget/main.tsx:113
+#: src/isomorphic/core/components/flow/settings-widget/main.tsx:122
+msgid "Enter profile picture URL"
+msgstr "Wprowadź link do zdjęcia profilowego"
 
 #: src/client/example/components/example-widget/components/example-form/main.tsx:34
 msgid "Enter some value"
 msgstr "Wprowadź jakąś wartość"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:40
+#: src/isomorphic/core/components/flow/error-widget/main.tsx:22
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:17
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:20
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:23
 msgid "Error"
 msgstr "Błąd"
 
 #: src/app/(root)/(main)/error/page.tsx:20
 #: src/app/(root)/error.tsx:11
-msgid "Error • orchid"
-msgstr "Błąd • orchid"
+msgid "Error • Account"
+msgstr "Błąd • Konto"
 
-#: src/isomorphic/core/components/flow/error-widget/main.tsx:25
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:19
+msgid "Error 404"
+msgstr "Błąd 404"
+
+#: src/isomorphic/core/components/flow/error-widget/main.tsx:32
+msgid "Error details not found"
+msgstr "Nie znaleziono szczegółów błędu"
+
+#: src/isomorphic/core/components/flow/error-widget/main.tsx:29
 msgid "Error in identity flow"
 msgstr "Błąd w procesie uwierzytelniania"
 
-#: src/isomorphic/core/components/flow/error-widget/main.tsx:16
-msgid "Error not found"
-msgstr "Błąd nie znaleziony"
+#: src/client/example/components/example-widget/main.tsx:71
+msgid "Example"
+msgstr "Przykład"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:51
-msgid "Info"
-msgstr "Informacja"
+#: src/client/example/components/example-widget/main.tsx:73
+msgid "Form"
+msgstr "Formularz"
 
-#: src/client/example/components/example-widget/main.tsx:39
-#: src/client/example/components/example-widget/main.tsx:60
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:35
+msgid "Home page"
+msgstr "Strona główna"
+
+#: src/client/example/components/example-widget/main.tsx:40
+#: src/client/example/components/example-widget/main.tsx:61
 msgid "Invalid input"
 msgstr "Nieprawidłowe dane wejściowe"
 
-#: src/isomorphic/core/components/flow/logout-success-widget/main.tsx:20
+#: src/isomorphic/core/components/flow/logout-success-widget/main.tsx:31
 msgid "Log in again"
 msgstr "Zaloguj się ponownie"
 
-#: src/isomorphic/core/components/flow/logout-success-widget/main.tsx:17
+#: src/isomorphic/core/components/flow/logout-success-widget/main.tsx:27
 msgid "Logged out"
 msgstr "Wylogowano"
 
 #: src/app/(root)/(main)/login/page.tsx:20
-msgid "Login • orchid"
-msgstr "Logowanie • orchid"
+msgid "Login • Account"
+msgstr "Logowanie • Konto"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:45
+#: src/isomorphic/identity/components/identity-widget/main.tsx:42
 msgid "Logout"
 msgstr "Wyloguj się"
 
+#: src/isomorphic/core/components/flow/logout-success-widget/main.tsx:20
+msgctxt "noun"
+msgid "Logout"
+msgstr "Wylogowanie"
+
 #: src/app/(root)/(main)/logout/success/page.tsx:20
-msgid "Logout • orchid"
-msgstr "Wylogowanie • orchid"
+msgid "Logout • Account"
+msgstr "Wylogowanie • Konto"
 
 #: src/app/(root)/not-found.tsx:15
-msgid "Not Found • orchid"
-msgstr "Nie znaleziono • orchid"
+msgid "Not Found • Account"
+msgstr "Nie znaleziono • Konto"
 
-#: src/app/(root)/layout.tsx:45
-msgid "orchid"
-msgstr "orchid"
-
-#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:15
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:30
 msgid "Page not found"
 msgstr "Nie znaleziono strony"
 
-#: src/isomorphic/core/components/flow/registration-widget/components/complete-registration-form/main.tsx:51
-#: src/isomorphic/core/components/flow/settings-widget/main.tsx:55
-msgid "Preferred Locale"
+#: src/isomorphic/core/components/flow/complete-registration-widget/main.tsx:97
+#: src/isomorphic/core/components/flow/settings-widget/main.tsx:106
+msgid "Preferred locale"
 msgstr "Preferowany język"
 
-#: src/isomorphic/core/components/flow/registration-widget/components/complete-registration-form/main.tsx:44
-#: src/isomorphic/core/components/flow/settings-widget/main.tsx:42
-msgid "Profile Picture URL"
+#: src/isomorphic/core/components/flow/complete-registration-widget/main.tsx:54
+#: src/isomorphic/core/components/flow/settings-widget/main.tsx:57
+msgid "Profile"
+msgstr "Profil"
+
+#: src/isomorphic/core/components/flow/complete-registration-widget/main.tsx:109
+#: src/isomorphic/core/components/flow/settings-widget/main.tsx:118
+msgid "Profile picture URL"
 msgstr "Link do zdjęcia profilowego"
 
 #: src/app/(root)/(main)/registration/page.tsx:20
-msgid "Registration • orchid"
-msgstr "Rejestracja • orchid"
+msgid "Registration • Account"
+msgstr "Rejestracja • Konto"
 
-#: src/isomorphic/core/components/generic/error-widget/main.tsx:25
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:32
 msgid "Retry"
 msgstr "Spróbuj ponownie"
 
-#: src/isomorphic/core/components/flow/settings-widget/main.tsx:64
+#: src/isomorphic/core/components/flow/settings-widget/main.tsx:52
 msgid "Save"
 msgstr "Zapisz"
 
-#: src/app/(root)/(main)/settings/page.tsx:20
-msgid "Settings • orchid"
-msgstr "Ustawienia • orchid"
+#: src/isomorphic/core/components/flow/logout-success-widget/main.tsx:25
+msgid "See you! You can close this window."
+msgstr "Do zobaczenia! Możesz zamknąć to okno."
 
-#: src/isomorphic/core/components/generic/error-widget/main.tsx:16
+#: src/isomorphic/core/components/flow/complete-registration-widget/main.tsx:101
+#: src/isomorphic/core/components/flow/settings-widget/main.tsx:110
+msgid "Select preferred locale"
+msgstr "Wybierz preferowany język"
+
+#: src/app/(root)/(main)/settings/page.tsx:20
+msgid "Settings • Account"
+msgstr "Ustawienia • Konto"
+
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:27
 msgid "Something went wrong"
 msgstr "Coś poszło nie tak"
 
@@ -190,17 +239,13 @@ msgstr "Coś poszło nie tak"
 msgid "Submit"
 msgstr "Wyślij"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:62
-msgid "Success"
-msgstr "Sukces"
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:27
+msgid "This page doesn't exist"
+msgstr "Ta strona nie istnieje"
 
 #: src/app/(root)/layout.tsx:39
 msgid "Users identity app 👤"
 msgstr "Users identity app 👤"
-
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:73
-msgid "Warning"
-msgstr "Ostrzeżenie"
 
 #: src/server/orpc/vars/procedures/vars/example/vars/validate/main.ts:27
 msgid "Why did the chicken cross the road? To get to the other side."

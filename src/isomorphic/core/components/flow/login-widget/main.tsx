@@ -1,10 +1,10 @@
 "use client";
 
-import { Loader } from "@mantine/core";
 import { useEffect, useRef } from "react";
 
 import type { LoginWidgetInput } from "./types";
 
+import { LoadingWidget } from "../../../../../common/core/components/generic/loading-widget";
 import { constants } from "./constants";
 import { getInputNode } from "./utils";
 
@@ -22,7 +22,7 @@ export function LoginWidget({ domain, flow }: LoginWidgetInput) {
 
   return (
     <>
-      <Loader />
+      <LoadingWidget color="ra-pink" />
       <form action={flow.ui.action} method={flow.ui.method} ref={formRef}>
         <input
           name={constants.nodes.csrf}

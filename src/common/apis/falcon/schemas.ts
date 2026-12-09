@@ -3372,14 +3372,14 @@ export const UpdateFedcmFlowResponseSchema = SuccessfulNativeLoginSchema;
 export const ZUpdateLoginFlowBody = UpdateLoginFlowBodySchema;
 
 export const ZUpdateLoginFlowHeaders = z.object({
-  "x-session-token": z
+  "X-Session-Token": z
     .string()
     .register(z.globalRegistry, {
       description:
         "The Session Token of the Identity performing the settings flow.",
     })
     .optional(),
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3401,7 +3401,7 @@ export const ZUpdateLoginFlowQuery = z.object({
 export const UpdateLoginFlowResponseSchema = SuccessfulNativeLoginSchema;
 
 export const ZCreateNativeLoginFlowHeaders = z.object({
-  "x-session-token": z
+  "X-Session-Token": z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3467,7 +3467,7 @@ export const ZCreateNativeLoginFlowQuery = z.object({
 export const CreateNativeLoginFlowResponseSchema = LoginFlowSchema;
 
 export const ZCreateBrowserLoginFlowHeaders = z.object({
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3533,7 +3533,7 @@ export const ZCreateBrowserLoginFlowQuery = z.object({
 export const CreateBrowserLoginFlowResponseSchema = LoginFlowSchema;
 
 export const ZGetLoginFlowHeaders = z.object({
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3555,7 +3555,7 @@ export const ZGetLoginFlowQuery = z.object({
 export const GetLoginFlowResponseSchema = LoginFlowSchema;
 
 export const ZUpdateLogoutFlowHeaders = z.object({
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3630,7 +3630,7 @@ export const CreateBrowserLogoutFlowResponseSchema = LogoutFlowSchema;
 export const ZUpdateRecoveryFlowBody = UpdateRecoveryFlowBodySchema;
 
 export const ZUpdateRecoveryFlowHeaders = z.object({
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3679,7 +3679,7 @@ export const ZCreateBrowserRecoveryFlowQuery = z.object({
 export const CreateBrowserRecoveryFlowResponseSchema = RecoveryFlowSchema;
 
 export const ZGetRecoveryFlowHeaders = z.object({
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3703,7 +3703,7 @@ export const GetRecoveryFlowResponseSchema = RecoveryFlowSchema;
 export const ZUpdateRegistrationFlowBody = UpdateRegistrationFlowBodySchema;
 
 export const ZUpdateRegistrationFlowHeaders = z.object({
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3807,7 +3807,7 @@ export const CreateBrowserRegistrationFlowResponseSchema =
   RegistrationFlowSchema;
 
 export const ZGetRegistrationFlowHeaders = z.object({
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3831,14 +3831,14 @@ export const GetRegistrationFlowResponseSchema = RegistrationFlowSchema;
 export const ZUpdateSettingsFlowBody = UpdateSettingsFlowBodySchema;
 
 export const ZUpdateSettingsFlowHeaders = z.object({
-  "x-session-token": z
+  "X-Session-Token": z
     .string()
     .register(z.globalRegistry, {
       description:
         "The Session Token of the Identity performing the settings flow.",
     })
     .optional(),
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3860,7 +3860,7 @@ export const ZUpdateSettingsFlowQuery = z.object({
 export const UpdateSettingsFlowResponseSchema = SettingsFlowSchema;
 
 export const ZCreateNativeSettingsFlowHeaders = z.object({
-  "x-session-token": z
+  "X-Session-Token": z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3875,7 +3875,7 @@ export const ZCreateNativeSettingsFlowHeaders = z.object({
 export const CreateNativeSettingsFlowResponseSchema = SettingsFlowSchema;
 
 export const ZCreateBrowserSettingsFlowHeaders = z.object({
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3900,14 +3900,14 @@ export const ZCreateBrowserSettingsFlowQuery = z.object({
 export const CreateBrowserSettingsFlowResponseSchema = SettingsFlowSchema;
 
 export const ZGetSettingsFlowHeaders = z.object({
-  "x-session-token": z
+  "X-Session-Token": z
     .string()
     .register(z.globalRegistry, {
       description:
         "The Session Token\n\nWhen using the SDK in an app without a browser, please include the\nsession token here.",
     })
     .optional(),
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -3931,7 +3931,7 @@ export const GetSettingsFlowResponseSchema = SettingsFlowSchema;
 export const ZUpdateVerificationFlowBody = UpdateVerificationFlowBodySchema;
 
 export const ZUpdateVerificationFlowHeaders = z.object({
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -4014,14 +4014,14 @@ export const ZGetVerificationFlowQuery = z.object({
 export const GetVerificationFlowResponseSchema = VerificationFlowSchema;
 
 export const ZDisableMyOtherSessionsHeaders = z.object({
-  "x-session-token": z
+  "X-Session-Token": z
     .string()
     .register(z.globalRegistry, {
       description:
         "Set the Session Token when calling from non-browser clients. A session token has a format of `MP2YWEMeM8MxjkGKpH4dqOQ4Q4DlSPaj`.",
     })
     .optional(),
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -4036,14 +4036,14 @@ export const ZDisableMyOtherSessionsHeaders = z.object({
 export const DisableMyOtherSessionsResponseSchema = DeleteMySessionsCountSchema;
 
 export const ZListMySessionsHeaders = z.object({
-  "x-session-token": z
+  "X-Session-Token": z
     .string()
     .register(z.globalRegistry, {
       description:
         "Set the Session Token when calling from non-browser clients. A session token has a format of `MP2YWEMeM8MxjkGKpH4dqOQ4Q4DlSPaj`.",
     })
     .optional(),
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -4119,14 +4119,14 @@ export const ZExchangeSessionTokenQuery = z.object({
 export const ExchangeSessionTokenResponseSchema = SuccessfulNativeLoginSchema;
 
 export const ZToSessionHeaders = z.object({
-  "x-session-token": z
+  "X-Session-Token": z
     .string()
     .register(z.globalRegistry, {
       description:
         "Set the Session Token when calling from non-browser clients. A session token has a format of `MP2YWEMeM8MxjkGKpH4dqOQ4Q4DlSPaj`.",
     })
     .optional(),
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
@@ -4151,14 +4151,14 @@ export const ZToSessionQuery = z.object({
 export const ToSessionResponseSchema = SessionSchema;
 
 export const ZDisableMySessionHeaders = z.object({
-  "x-session-token": z
+  "X-Session-Token": z
     .string()
     .register(z.globalRegistry, {
       description:
         "Set the Session Token when calling from non-browser clients. A session token has a format of `MP2YWEMeM8MxjkGKpH4dqOQ4Q4DlSPaj`.",
     })
     .optional(),
-  cookie: z
+  Cookie: z
     .string()
     .register(z.globalRegistry, {
       description:
