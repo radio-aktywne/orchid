@@ -9,7 +9,6 @@ import type {
 import type { Schemas } from "./schemas";
 import type { Keys } from "./types";
 
-import { Metadata } from "../../../../../isomorphic/metadata/components/metadata";
 import { createMetadata } from "../../../../../server/metadata/lib/create-metadata";
 import { LogoutSuccessPageView } from "./page.view";
 
@@ -35,10 +34,5 @@ export default async function LogoutSuccessPage({}: PageInput<
 >) {
   await connection();
 
-  return (
-    <>
-      <Metadata title={await getTitle({})} />
-      <LogoutSuccessPageView />
-    </>
-  );
+  return <LogoutSuccessPageView />;
 }
