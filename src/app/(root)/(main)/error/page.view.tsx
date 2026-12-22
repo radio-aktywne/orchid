@@ -13,15 +13,12 @@ export async function ErrorPageView({
   const { error } = await (async () => {
     if (!id) return { error: undefined };
 
-    const { data, error, response } =
-      await state.current.apis.falcon.getFlowError({
-        headers: { Accept: "application/json" },
-        query: { id: id },
-      });
+    const { data, error } = await state.current.apis.falcon.getFlowError({
+      headers: { Accept: "application/json" },
+      query: { id: id },
+    });
 
-    if (response?.status === 404) return { error: undefined };
-    if (error)
-      throw new Error(`Failed to fetch error details: ${error.error.message}`);
+    if (error) return { error: undefined };
 
     return { error: data };
   })();

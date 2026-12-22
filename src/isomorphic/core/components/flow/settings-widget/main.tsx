@@ -64,7 +64,7 @@ export function SettingsWidget({ flow }: SettingsWidgetInput) {
               value={nodes.csrf.attributes.value as string}
             />
             <Group gap="lg" wrap="nowrap">
-              <Paper shadowColor="ra-pink" shadowSize="sm">
+              <Paper color="ra-pink" shadow="sm">
                 <Avatar
                   alt={name}
                   color="ra-pink"
